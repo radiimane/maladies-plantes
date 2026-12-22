@@ -29,7 +29,7 @@ st.markdown("""
 </style>
 <div class="banniere">
   <h1>🌿 Détection des maladies des plantes</h1>
-  <p>Projet de Machine Learning · Master IA et Cybersécurité · LBP + SVM</p>
+  <p>Projet de vision par ordinateur · Master IA et Cybersécurité · LBP + SVM</p>
 </div>
 """, unsafe_allow_html=True)
 
