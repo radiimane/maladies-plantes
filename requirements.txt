@@ -1,0 +1,6 @@
+scikit-learn==1.6.1
+scikit-image==0.25.2
+opencv-python-headless
+numpy
+joblib
+gradio
