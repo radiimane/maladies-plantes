@@ -59,9 +59,9 @@ def carte(titre, classe, style):
 
 
 with st.sidebar:
-    st.header("📊 Le projet")
+    st.header("📊 ")
     st.metric("Accuracy · LBP + SVM", "47,3 %")
-    st.metric("Accuracy · Modèle amélioré", "90,8 %")
+    st.metric("Accuracy · Modèle amélioré ( LBP + couleur + HOG ) ", "90,8 %")
     st.caption("38 classes · 17 910 images PlantVillage · 80 % entraînement, 20 % test")
     st.divider()
     st.caption("Les modèles ont appris sur des feuilles détourées sur fond noir. "
