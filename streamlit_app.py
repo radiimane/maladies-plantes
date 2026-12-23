@@ -98,5 +98,5 @@ with droite:
         with st.spinner("Analyse en cours..."):
             a = base["pipeline"].predict(extraire_lbp(image, base["parametres"]).reshape(1, -1))[0]
             b = plus["pipeline"].predict(extraire_v2(image).reshape(1, -1))[0]
-        carte("Modèle amélioré · texture + couleur + forme", b, "amelioree")
+        carte("Modèle amélioré · LBP + couleur + forme", b, "amelioree")
         carte("Modèle principal · LBP + SVM", a, "principale")
