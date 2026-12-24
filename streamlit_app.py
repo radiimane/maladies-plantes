@@ -127,13 +127,12 @@ def carte(titre, classe, style=""):
 
 # ---------------- Barre latérale ----------------
 with st.sidebar:
-    html(f'<div class="side"><div class="logo"><div class="ic">{FEUILLE.format(t=30)}</div>a'
+    html(f'<div class="side"><div class="logo"><div class="ic">{FEUILLE.format(t=30)}</div>'
          '<div><b>PhytoVision</b><small>PLANT DISEASE LAB</small></div></div>'
          '<h4>Projet de vision par ordinateur</h4><div class="l">Master IA et Cybersécurité</div><hr>'
          '<h4>Jeu de données</h4><div class="l">PlantVillage · feuilles segmentées</div>'
          '<div class="l">38 classes · 17 910 images</div><div class="l">14 328 train · 3 582 test</div><hr>'
-         '<h4>Méthodes</h4><div class="l">LBP + SVM RBF</div><div class="l">LBP spatial + HSV + LAB</div>'
-         '<div class="l">HOG + PCA + SVM</div>'
+         
          '<div class="note"><b>À savoir</b>Modèles entraînés sur des feuilles détourées sur fond noir.</div></div>')
 
 # ---------------- En-tête ----------------
