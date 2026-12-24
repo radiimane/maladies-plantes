@@ -127,7 +127,7 @@ def carte(titre, classe, style=""):
 
 # ---------------- Barre latérale ----------------
 with st.sidebar:
-    html(f'<div class="side"><div class="logo"><div class="ic">{FEUILLE.format(t=30)}</div>'
+    html(f'<div class="side"><div class="logo"><div class="ic">{FEUILLE.format(t=30)}</div>a'
          '<div><b>PhytoVision</b><small>PLANT DISEASE LAB</small></div></div>'
          '<h4>Projet de vision par ordinateur</h4><div class="l">Master IA et Cybersécurité</div><hr>'
          '<h4>Jeu de données</h4><div class="l">PlantVillage · feuilles segmentées</div>'
@@ -142,7 +142,7 @@ html(f'<div class="hero"><div class="ic">{FEUILLE.format(t=50)}</div><div>'
      '<div class="t">Détection des maladies<br>des plantes</div>'
      '<div class="s">Extraction de texture LBP et classification SVM.</div></div></div>')
 
-stats = [("Modèle enrichi", "90,76 %", "LBP · couleur · HOG"), ("LBP seul", "47,26 %", "Modèle de référence"),
+stats = [("Modèle enrichi", "90,76 %", "LBP · couleur · HOG"), ("LBP + svm ", "47,26 %", "Modèle de référence"),
          ("Classes reconnues", "38", "Plantes et maladies"), ("Images utilisées", "17 910", "PlantVillage · 80/20")]
 html('<div class="stats">' + "".join(
     f'<div class="stat"><div class="n">{n}</div><div class="v">{v}</div><div class="d">{d}</div></div>'
@@ -192,10 +192,10 @@ with performances, st.container(key="bloc_perf"):
     lignes = [("Accuracy", 47.26, 90.76), ("Precision (macro)", 47.07, 91.07),
               ("Recall (macro)", 47.63, 90.75), ("F1-score (macro)", 46.34, 90.85)]
     fr = lambda v: f"{v:.2f} %".replace(".", ",")
-    html('<table class="perf"><tr><th>Métrique</th><th>LBP + SVM</th><th>Modèle enrichi</th></tr>'
+    html('<table class="perf"><tr><th>Métrique</th><th>LBP + SVM</th><th>Modèle enrichi (LBP + couleur + forme)</th></tr>'
          + "".join(f"<tr><td>{n}</td><td>{fr(a)}</td><td><b>{fr(b)}</b></td></tr>" for n, a, b in lignes)
          + "</table><br>")
-    for nom, v in [("LBP + SVM", 47.26), ("Modèle enrichi", 90.76)]:
+    for nom, v in [("LBP + SVM", 47.26), ("Modèle enrichi(LBP + couleur + forme)", 90.76)]:
         html(f'<div>{nom} · {fr(v)}</div><div class="barre"><i style="width:{v}%"></i></div>')
 
 # ---------------- Onglet 3 : méthodologie ----------------
