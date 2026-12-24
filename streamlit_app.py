@@ -12,6 +12,8 @@ import joblib
 7
 import numpy as np
 8
+
+
 import streamlit as st
 9
 from skimage.feature import local_binary_pattern
@@ -26,8 +28,6 @@ DOSSIER = Path(__file__).resolve().parent
 14
 EXEMPLE = DOSSIER / "feuille_mais_rouille.jpg"
 15
-
-
 
 16
 st.set_page_config(page_title="PhytoVision", page_icon="🌿", layout="wide")
